@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Diri - Nama Kamu</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Background bintang -->
+  <canvas id="stars"></canvas>
+
+  <header class="hero">
+    <div class="container">
+      <img src="https://i.imgur.com/vb8IhcA.png" class="avatar" alt="Foto Profil" data-aos="zoom-in">
+      <h1 data-aos="fade-up">Adam Ezra Respati😄</h1>
+      <p class="tagline" data-aos="fade-up" data-aos-delay="100">Pelajar | Kreatif | Suka Ngoding 💜</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" data-aos="fade-up">
+      <h2>💬 Tentang Saya</h2>
+      <p>
+        Halo! Saya adalah seseorang yang suka belajar hal baru dan berkreasi.
+        Website ini saya buat untuk memperkenalkan diri saya secara singkat —
+        agar keren dan beda dari yang lain.
+      </p>
+    </section>
+
+    <section class="card" data-aos="fade-right">
+      <h2>🎓 Pendidikan</h2>
+      <ul>
+        <li><strong>SMAN 1 NGANJUK</strong> — 2025–Sekarang</li>
+        <li><strong>SMPN 1 NGANJUK</strong> — 2022-2025</li>
+        <li><strong>SDN 2 KAUMAN</strong> — 2016-2022</li>
+      </ul>
+    </section>
+
+    <section class="card" data-aos="fade-left">
+      <h2>🎯 Pengalaman</h2>
+      <ul>
+        <li>Buat website pribadi</li>
+      </ul>
+    </section>
+
+    <section class="card" data-aos="fade-up">
+      <h2>💪 Skill</h2>
+      <div class="skill">
+        <label>HTML</label>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+      <div class="skill">
+        <label>CSS</label>
+        <div class="bar"><span style="width:80%"></span></div>
+      </div>
+      <div class="skill">
+        <label>Canva</label>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+    </section>
+
+    <section class="card contact" data-aos="zoom-in">
+      <h2>📞 Kontak</h2>
+      <p>Email: <a href="cilzex871@gmail.com">cilzex871@gmail.com</a></p>
+      <p>Instagram: <a href="#">@admzraa_</a></p>
+      <p>Lokasi: Nganjuk, Indonesia</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>💜 Dibuat dengan semangat oleh <strong>Adam</strong> © <span id="year"></span></p>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init({ duration: 900, once: true });
+  </script>
+</body>
+</html>

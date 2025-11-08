@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --ungu: #8b5cf6;
+  --ungu-tua: #6d28d9;
+  --bg: #f5f3ff;
+  --card: #ffffff;
+  --text: #2e1065;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Background bintang */
+#stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -9999; /* pastikan paling belakang */
+  background: radial-gradient(circle at bottom, #c4b5fd 0%, #a78bfa 100%);
+}
+
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header / Hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px 30px;
+  background: linear-gradient(135deg, var(--ungu), var(--ungu-tua));
+  color: white;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+.hero .avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Card */
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 25px 0;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+h2 {
+  color: var(--ungu-tua);
+  margin-bottom: 10px;
+}
+
+/* Skill Bars */
+.skill {
+  margin: 10px 0;
+}
+.skill label {
+  font-weight: 600;
+}
+.bar {
+  background: #ddd6fe;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--ungu), var(--ungu-tua));
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--ungu-tua);
+  font-size: 0.95rem;
+}
+footer strong {
+  color: var(--ungu);
+}
+
+/* Links */
+a {
+  color: var(--ungu);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.6rem; }
+  .tagline { font-size: 0.95rem; }
+}
